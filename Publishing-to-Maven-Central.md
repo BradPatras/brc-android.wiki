@@ -1,0 +1,8 @@
+This library is hosted on Sonatype's Maven Central Repository.  I'm using a [gradle plugin](https://github.com/vanniktech/gradle-maven-publish-plugin) by [vanniktech](https://github.com/vanniktech) to automate the build/upload process.
+
+1. Update library version in `build.gradle` and `gradle.properties`, and `README.md`
+2. Run top level `publish` gradle task
+3. Go to [sonatype staging area](https://s01.oss.sonatype.org/#stagingRepositories) and `close` the repo
+4. Go to [sonatype staging area](https://s01.oss.sonatype.org/#stagingRepositories) and `release` the repo
+
+You can see the currently available versions on the [brc-android maven central page](https://ossindex.sonatype.org/component/pkg:maven/io.github.bradpatras/brc-android).
