@@ -5,4 +5,4 @@ This library is hosted on Sonatype's Maven Central Repository.  I'm using a [gra
 3. Go to [sonatype staging area](https://s01.oss.sonatype.org/#stagingRepositories) and `close` the repo
 4. Go to [sonatype staging area](https://s01.oss.sonatype.org/#stagingRepositories) and `release` the repo
 
-You can see the currently available versions on the [brc-android maven central page](https://repo1.maven.org/maven2/io/github/bradpatras/brc-android/).
+You can see the currently available versions on the [brc-android maven central page](https://search.maven.org/artifact/io.github.bradpatras/brc-android) (this page may take a few hours to reflect the newly published version)
